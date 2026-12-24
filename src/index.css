@@ -1,4 +1,4 @@
-@import '@fontsource-variable/manrope/index.css';
+@import '@fontsource-variable/onest/index.css';
 @import '@fontsource-variable/dm-sans/index.css';
 @import 'leaflet/dist/leaflet.css';
 @import 'tailwindcss';
@@ -11,9 +11,9 @@
   --color-moss: #4f665d; /* екінші реттік мәтін, cream үстінде 5.9:1 */
   --color-sand: #e6e4d8;
 
-  /* DM Sans-та кириллица жоқ. Қазақша мәтін — Manrope, ағылшынша тақырып пен сандар — DM Sans. */
-  --font-sans: 'Manrope Variable', system-ui, sans-serif;
-  --font-display: 'DM Sans Variable', 'Manrope Variable', system-ui, sans-serif;
+  /* DM Sans-та кириллица жоқ. Қазақша мәтін — Onest: әіңғүұқөһ әріптері түгел бар. Ағылшынша тақырып — DM Sans. */
+  --font-sans: 'Onest Variable', system-ui, sans-serif;
+  --font-display: 'DM Sans Variable', 'Onest Variable', system-ui, sans-serif;
 
   --radius-card: 1.75rem;
   --shadow-soft: 0 1px 2px rgb(16 37 31 / 0.04), 0 12px 32px -12px rgb(16 37 31 / 0.16);
@@ -31,6 +31,7 @@
   }
   h1, h2, h3 {
     @apply font-bold tracking-tight text-balance;
+    word-spacing: -0.05em;
   }
   p {
     @apply text-pretty;

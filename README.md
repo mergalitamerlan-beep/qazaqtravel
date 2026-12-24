@@ -96,4 +96,4 @@ React, TypeScript, Vite, Tailwind CSS, Framer Motion, React Router, Recharts, Re
 - **Фотолар:** Wikimedia Commons. Авторы, лицензиясы мен сілтемесі `src/data/photo-credits.json` файлында және галереяда.
 - **AI суреттер:** Canva арқылы жасалған, галереяда «AI сурет» деп белгіленген.
 - **Музыка:** `scripts/generate_music.py` арқылы синтезделген авторлық әуен.
-- **Қаріп:** Manrope және DM Sans. DM Sans-та кириллица жоқ, сондықтан қазақша мәтін Manrope-пен терілген.
+- **Қаріп:** Onest және DM Sans. DM Sans-та кириллица жоқ, сондықтан қазақша мәтін Onest-пен терілген.

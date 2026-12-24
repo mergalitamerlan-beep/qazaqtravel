@@ -52,7 +52,7 @@ export function ElevationProfile() {
         </div>
         <div className="min-h-[15rem] lg:w-[27rem]" aria-live="polite">
           <motion.div key={place.slug} initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: 0.15 }}>
-            <p className="font-display text-7xl leading-none font-bold tracking-[-0.05em] text-lime tabular-nums md:text-8xl">{formatMeters(place.elevation)}</p>
+            <p className="text-7xl leading-none font-bold tracking-[-0.05em] text-lime tabular-nums md:text-8xl">{formatMeters(place.elevation)}</p>
             <h3 className="mt-3 text-3xl">{place.name}</h3>
             <p className="mt-2 leading-relaxed text-white/90">{place.summary}</p>
             <Button to={`/destinations/${place.slug}`} variant="ghost" className="mt-5">View Details</Button>
@@ -87,7 +87,7 @@ export function ElevationProfile() {
                 <span className={`rounded-full ring-8 transition-all duration-300 ${selected ? 'size-6 bg-white ring-lime/50' : 'size-4 bg-lime ring-transparent group-hover:ring-lime/35'}`} />
                 <span className={`absolute bottom-[90%] hidden text-center leading-tight whitespace-nowrap transition-colors md:block ${selected ? 'text-lime' : 'text-white'}`}>
                   <span className="block font-semibold">{d.name}</span>
-                  <span className="font-display tabular-nums">{formatMeters(d.elevation)}</span>
+                  <span className="tabular-nums">{formatMeters(d.elevation)}</span>
                 </span>
               </button>
             )

@@ -44,7 +44,7 @@ export default function AboutPage() {
             {keyFigures.map((f) => (
               <div key={f.value} className="flex flex-col border-t-2 border-ink/80 pt-5">
                 <dt className="order-2 mt-3 text-lg leading-snug font-semibold">{f.label}</dt>
-                <dd className="order-1 font-display text-[clamp(4rem,8.2vw,7.25rem)] leading-[0.85] font-bold tracking-[-0.06em] whitespace-nowrap text-ink">{f.value}</dd>
+                <dd className="order-1 text-[clamp(4rem,8.2vw,7.25rem)] leading-[0.85] font-bold tracking-[-0.06em] whitespace-nowrap text-ink">{f.value}</dd>
                 <dd className="order-3 mt-2 text-sm text-ink/80"><a href={f.source.url} target="_blank" rel="noreferrer" className="underline underline-offset-2 hover:text-forest">{f.source.label}</a></dd>
               </div>
             ))}

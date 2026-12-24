@@ -26,7 +26,7 @@ export function Reasons() {
               const open = i === active
               return (
                 <li key={r.title}>
-                  <button type="button" aria-expanded={open} onClick={() => setActive(i)} onMouseEnter={() => setActive(i)} className={`block w-full py-2 text-left text-[clamp(2.1rem,5.2vw,4.75rem)] leading-[1.02] font-extrabold tracking-[-0.04em] transition-colors duration-300 ${open ? 'text-ink' : 'text-forest/45 hover:text-forest'}`}>
+                  <button type="button" aria-expanded={open} onClick={() => setActive(i)} onMouseEnter={() => setActive(i)} className={`block w-full py-2 text-left text-[clamp(2.1rem,5.2vw,4.75rem)] leading-[1.02] font-extrabold tracking-[-0.022em] transition-colors duration-300 ${open ? 'text-ink' : 'text-forest/45 hover:text-forest'}`}>
                     {r.title}
                   </button>
                   <div className={`grid transition-[grid-template-rows,opacity] duration-500 ease-out-soft ${open ? 'grid-rows-[1fr]' : 'grid-rows-[0fr] opacity-0'}`}>

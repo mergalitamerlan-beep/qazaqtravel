@@ -42,7 +42,7 @@ export function HomePage() {
         <div className="absolute inset-0 -z-10 bg-linear-to-r from-forest via-forest/85 to-forest/25" />
         <Shanyrak className="absolute top-1/2 -right-40 -z-10 size-[34rem] -translate-y-1/2 text-lime/90 max-md:opacity-25 md:-right-24 md:size-[44rem]" />
         <div className="shell py-24 md:py-40">
-          <h2 className="max-w-3xl text-[clamp(2.6rem,6.4vw,5.75rem)] leading-[0.98] font-extrabold tracking-[-0.04em]">Қайда барарыңызды білмейсіз бе?</h2>
+          <h2 className="max-w-3xl text-[clamp(2.6rem,6.4vw,5.75rem)] leading-[0.98] font-extrabold tracking-[-0.022em]">Қайда барарыңызды білмейсіз бе?</h2>
           <p className="mt-6 max-w-lg text-xl leading-relaxed text-white/90">Маусымды, күн санын және қызығушылығыңызды айтыңыз, Smart Travel сізге сай бағытты есептеп береді.</p>
           <div className="mt-9 flex flex-wrap gap-3">
             <Button to="/smart-travel" variant="lime">Бағыт таңдау</Button>
