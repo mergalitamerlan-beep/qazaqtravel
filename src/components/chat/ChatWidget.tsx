@@ -35,7 +35,7 @@ export function ChatWidget() {
           aria-label="AI көмекшіні ашу"
           whileHover={{ scale: 1.05 }}
           whileTap={{ scale: 0.95 }}
-          className="fixed right-4 bottom-4 z-30 flex h-13 items-center gap-2.5 rounded-full bg-lime px-5 font-semibold text-ink shadow-lift sm:right-6 sm:bottom-6"
+          className="fixed right-4 bottom-4 z-30 flex h-13 items-center gap-2.5 rounded-full bg-ink px-5 font-semibold text-lime ring-1 ring-white/25 shadow-lift sm:right-6 sm:bottom-6"
         >
           <MessageCircle className="size-5" aria-hidden />
           AI Guide

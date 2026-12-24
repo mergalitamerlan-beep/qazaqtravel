@@ -20,7 +20,7 @@ export default function GuidePage() {
       <div className="absolute inset-0 -z-10 bg-linear-to-r from-ink/92 via-ink/75 to-ink/40" />
       <div className="shell grid gap-10 pt-28 pb-24 lg:min-h-dvh lg:grid-cols-[1fr_30rem] lg:items-center lg:gap-16 lg:pt-32 lg:pb-16">
         <div>
-          <h1 className="text-4xl leading-[1.08] md:text-6xl">Қазақстан бойынша жеке гидіңіз</h1>
+          <h1 className="text-[clamp(2.7rem,5.6vw,5.25rem)] leading-[0.97] font-extrabold tracking-[-0.04em]">Қазақстан бойынша жеке гидіңіз</h1>
           <p className="mt-5 max-w-xl text-lg leading-relaxed text-white/85">Сұрағыңызды қазақша, орысша немесе ағылшынша жазыңыз. Көмекші бағыт таңдап, күндерге бөлінген жоспар құрып береді.</p>
           <ul className="mt-9 hidden max-w-xl gap-3 sm:grid sm:grid-cols-2">
             {abilities.map(({ icon: Icon, title, prompt }) => (

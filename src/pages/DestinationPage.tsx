@@ -44,7 +44,7 @@ function Details({ destination: d }: { destination: Destination }) {
       <div className="shell grid gap-12 py-14 md:py-20 lg:grid-cols-[1fr_23rem]">
         <div>
           <Link to="/destinations" className="font-semibold text-forest underline-offset-4 hover:underline">Барлық бағыттар</Link>
-          <div className="mt-6 max-w-2xl space-y-5 text-lg leading-relaxed">
+          <div className="mt-6 max-w-2xl space-y-5 text-lg leading-relaxed [&>p:first-child]:text-2xl [&>p:first-child]:leading-snug [&>p:first-child]:font-semibold md:[&>p:first-child]:text-3xl">
             {d.description.map((p) => <p key={p}>{p}</p>)}
           </div>
           <FactList facts={d.facts} className="mt-9 [&>div]:bg-white [&>div]:shadow-soft" />
@@ -80,17 +80,17 @@ function Details({ destination: d }: { destination: Destination }) {
         </aside>
       </div>
       {gallery.length > 1 && (
-        <section className="shell pb-16">
-          <h2 className="mb-7 text-3xl">Суреттер</h2>
+        <section className="shell pb-20">
+          <h2 className="mb-8 text-4xl md:text-6xl">Суреттер</h2>
           <Gallery items={gallery} />
         </section>
       )}
-      <section className="shell pb-20 md:pb-28">
-        <h2 className="mb-8 text-3xl">Ұқсас бағыттар</h2>
-        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {similar.map((s) => <DestinationCard key={s.slug} destination={s} />)}
+      <section className="bg-lime py-20 md:py-28"><div className="shell">
+        <h2 className="mb-10 text-4xl md:text-6xl">Ұқсас бағыттар</h2>
+        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {similar.map((s) => <div key={s.slug} className="h-[27rem]"><DestinationCard destination={s} /></div>)}
         </div>
-      </section>
+      </div></section>
     </>
   )
 }

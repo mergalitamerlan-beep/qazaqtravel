@@ -4,6 +4,7 @@ import { GuestMixChart } from '@/components/about/GuestMixChart'
 import { GuestsChart } from '@/components/about/GuestsChart'
 import { SeasonCalendar } from '@/components/about/SeasonCalendar'
 import { Button } from '@/components/ui/Button'
+import { OrnamentBand, Shanyrak } from '@/components/ui/Ornament'
 import { PageHeader } from '@/components/ui/PageHeader'
 import { Photo } from '@/components/ui/Photo'
 import { Reveal } from '@/components/ui/Reveal'
@@ -26,24 +27,25 @@ export default function AboutPage() {
 
       <section className="shell grid gap-10 py-16 md:py-24 lg:grid-cols-[1fr_1.1fr] lg:items-center lg:gap-16">
         <div>
-          <h2 className="text-3xl leading-tight md:text-[2.75rem]">Жобаның мақсаты</h2>
+          <h2 className="text-4xl leading-[1.04] md:text-6xl">Жобаның мақсаты</h2>
           <div className="mt-6 max-w-xl space-y-5 text-lg leading-relaxed">
             <p>Саяхатшы бір бетте отырып бағыт таңдап, ауа райын тексеріп, маршрут құра алуы керек. QazaqTravel осы үш қадамды біріктіреді.</p>
             <p>Жоба екі топқа арналған: елін жаңа қырынан танығысы келетін тұрғындарға және Қазақстанға алғаш келетін қонақтарға.</p>
           </div>
         </div>
-        <Reveal><Photo id="turkistan" sizes="(min-width: 1024px) 50vw, 100vw" className="aspect-[3/2] rounded-[2.5rem]" /></Reveal>
+        <Reveal><Photo id="turkistan" sizes="(min-width: 1024px) 50vw, 100vw" className="aspect-[4/3] rounded-[2.5rem]" /></Reveal>
       </section>
 
-      <section className="bg-ink py-16 text-white md:py-24">
+      <section className="overflow-hidden bg-lime pb-16 md:pb-24">
+        <OrnamentBand className="mb-16 text-forest/25 md:mb-24" />
         <div className="shell">
-          <SectionHeading light title="Туризм неге маңызды?" text="2025 жылғы көрсеткіштер саланың экономикадағы салмағын көрсетеді." />
-          <dl className="grid gap-x-8 gap-y-10 sm:grid-cols-2 lg:grid-cols-4">
+          <SectionHeading title="Туризм неге маңызды?" text="2025 жылғы көрсеткіштер саланың экономикадағы салмағын көрсетеді." />
+          <dl className="grid gap-x-12 gap-y-10 md:grid-cols-2">
             {keyFigures.map((f) => (
-              <div key={f.value} className="flex flex-col">
-                <dt className="order-2 mt-2 leading-relaxed text-white/80">{f.label}</dt>
-                <dd className="order-1 font-display text-5xl font-bold tracking-tight whitespace-nowrap text-lime">{f.value}</dd>
-                <dd className="order-3 mt-2 text-sm text-white/65"><a href={f.source.url} target="_blank" rel="noreferrer" className="underline underline-offset-2 hover:text-lime">{f.source.label}</a></dd>
+              <div key={f.value} className="flex flex-col border-t-2 border-ink/80 pt-5">
+                <dt className="order-2 mt-3 text-lg leading-snug font-semibold">{f.label}</dt>
+                <dd className="order-1 font-display text-[clamp(4rem,8.2vw,7.25rem)] leading-[0.85] font-bold tracking-[-0.06em] whitespace-nowrap text-ink">{f.value}</dd>
+                <dd className="order-3 mt-2 text-sm text-ink/80"><a href={f.source.url} target="_blank" rel="noreferrer" className="underline underline-offset-2 hover:text-forest">{f.source.label}</a></dd>
               </div>
             ))}
           </dl>
@@ -69,27 +71,26 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <section className="shell pb-16 md:pb-24">
-        <SectionHeading title="Цифрлық технология нені өзгертеді" text="Саяхатшының төрт мәселесі және олардың осы сайттағы шешімі." />
-        <ul className="grid gap-5 md:grid-cols-2">
-          {technologies.map(({ icon: Icon, title, problem, solution }, i) => (
-            <li key={title}>
-              <Reveal delay={(i % 2) * 0.08} className="h-full">
-                <div className="flex h-full gap-5 rounded-card bg-white p-6 shadow-soft md:p-7">
-                  <span className="grid size-13 shrink-0 place-items-center rounded-2xl bg-lime"><Icon className="size-6" aria-hidden /></span>
-                  <div>
-                    <h3 className="text-xl">{title}</h3>
-                    <p className="mt-2 text-moss">{problem}.</p>
-                    <p className="mt-2 leading-relaxed">{solution}</p>
-                  </div>
+      <section className="relative isolate overflow-hidden bg-ink py-20 text-white md:py-28">
+        <Shanyrak className="absolute -top-48 -right-48 -z-10 size-[40rem] text-forest" />
+        <div className="shell">
+          <SectionHeading light title="Цифрлық технология нені өзгертеді" text="Саяхатшының төрт мәселесі және олардың осы сайттағы шешімі." />
+          <ul>
+            {technologies.map(({ icon: Icon, title, problem, solution }) => (
+              <li key={title} className="group grid gap-x-10 gap-y-3 border-t border-white/20 py-7 transition-colors duration-300 hover:border-lime md:grid-cols-[4.5rem_1fr_1.1fr] md:items-center md:py-9">
+                <span className="grid size-16 place-items-center rounded-full bg-white/10 text-lime transition-colors duration-300 group-hover:bg-lime group-hover:text-ink"><Icon className="size-7" aria-hidden /></span>
+                <h3 className="text-3xl md:text-4xl">{title}</h3>
+                <div>
+                  <p className="text-white/70">{problem}.</p>
+                  <p className="mt-1.5 text-lg leading-relaxed">{solution}</p>
                 </div>
-              </Reveal>
-            </li>
-          ))}
-        </ul>
-        <div className="mt-10 flex flex-wrap gap-3">
-          <Button to="/smart-travel">Smart Travel құралдарын ашу</Button>
-          <Button to="/guide" variant="outline">AI гидпен сөйлесу</Button>
+              </li>
+            ))}
+          </ul>
+          <div className="mt-10 flex flex-wrap gap-3">
+            <Button to="/smart-travel" variant="lime">Smart Travel құралдарын ашу</Button>
+            <Button to="/guide" variant="ghost">AI гидпен сөйлесу</Button>
+          </div>
         </div>
       </section>
     </>

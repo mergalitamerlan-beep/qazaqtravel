@@ -4,7 +4,6 @@ import { LivingSteppe } from '@/components/smart/LivingSteppe'
 import { TravelAgent } from '@/components/smart/TravelAgent'
 import { WeatherWidget } from '@/components/smart/WeatherWidget'
 import { PageHeader } from '@/components/ui/PageHeader'
-import { Reveal } from '@/components/ui/Reveal'
 import { SectionHeading } from '@/components/ui/SectionHeading'
 import { usePageTitle } from '@/lib/usePageTitle'
 
@@ -25,12 +24,14 @@ export default function SmartTravelPage() {
         </nav>
       </PageHeader>
 
-      <section id="agent" className="shell py-16 md:py-24">
-        <SectionHeading title="AI Travel Agent" text="Қалауыңызды өзгерткен сайын ұсыныс бірден қайта есептеледі." />
-        <TravelAgent />
+      <section id="agent" className="bg-lime py-20 md:py-28">
+        <div className="shell">
+          <SectionHeading title="AI Travel Agent" text="Қалауыңызды өзгерткен сайын ұсыныс бірден қайта есептеледі." />
+          <TravelAgent />
+        </div>
       </section>
 
-      <section id="map" className="shell pb-16 md:pb-24">
+      <section id="map" className="shell py-20 md:py-28">
         <SectionHeading title="Карта мен ауа райы" text="Маркерді басып, орынның сипаттамасын оқыңыз. Барар жердің бүгінгі ауа райын қатар тексеріңіз." />
         <div className="grid grid-cols-1 gap-6 lg:grid-cols-[minmax(0,1fr)_23rem]">
           <div className="min-w-0"><KazakhstanMap /></div>
@@ -38,14 +39,16 @@ export default function SmartTravelPage() {
         </div>
       </section>
 
-      <section id="table" className="shell pb-16 md:pb-24">
+      <section id="table" className="shell pb-20 md:pb-28">
         <SectionHeading title="Бағыттар кестесі" text="Іздеңіз, сүзіңіз, баған тақырыбын басып сұрыптаңыз." />
         <DestinationTable />
       </section>
 
-      <section id="steppe" className="shell pb-20 md:pb-28">
-        <SectionHeading title="Тірі дала" text="Сырғытпаны жылжытып, қазақ даласының бір тәулігін көріңіз." />
-        <Reveal><LivingSteppe /></Reveal>
+      <section id="steppe" className="bg-ink py-20 md:py-28">
+        <div className="shell">
+          <SectionHeading light title="Тірі дала" text="Сырғытпаны жылжытып, қазақ даласының бір тәулігін көріңіз." />
+        </div>
+        <div className="mx-auto max-w-[100rem] px-3"><LivingSteppe /></div>
       </section>
     </>
   )

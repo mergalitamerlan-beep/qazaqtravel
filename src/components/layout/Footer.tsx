@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom'
 import { author, navigation } from '@/config/site'
 import { destinations } from '@/data/destinations'
+import { OrnamentBand } from '@/components/ui/Ornament'
 import { Logo } from './Logo'
 
 const credits = [
@@ -15,7 +16,8 @@ const linkClass = 'text-white/75 transition-colors hover:text-lime'
 
 export function Footer() {
   return (
-    <footer className="bg-ink pb-28 text-white sm:pb-24">
+    <footer className="overflow-hidden bg-ink text-white">
+      <OrnamentBand className="bg-lime text-forest" />
       <div className="shell grid gap-12 pt-16 md:grid-cols-2 lg:grid-cols-[1.5fr_1fr_1fr_1.6fr]">
         <div>
           <Logo />
@@ -46,8 +48,10 @@ export function Footer() {
         </div>
       </div>
       <div className="shell mt-14">
-        <p className="border-t border-white/15 pt-6 text-sm text-white/65">© 2026 QazaqTravel.</p>
+        <p className="text-sm text-white/70">© 2026 QazaqTravel.</p>
       </div>
+      {/* Соңғы белгі: брендтің үлкен жазуы экранның төменгі жиегінен шығып тұр */}
+      <p aria-hidden className="mt-6 -mb-[2.8vw] text-center font-display text-[17.4vw] leading-[0.8] font-bold tracking-[-0.06em] whitespace-nowrap text-forest select-none max-sm:mb-16">QazaqTravel</p>
     </footer>
   )
 }
