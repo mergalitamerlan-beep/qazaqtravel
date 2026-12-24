@@ -10,6 +10,8 @@ export type ChatMode = 'live' | 'demo'
 
 /** Сервер AI кілтімен іске қосылған ба? Сервер жоқ болса — демо. */
 export async function fetchMode(): Promise<ChatMode> {
+  // GitHub Pages-те сервер жоқ, сондықтан бірден демо режим
+  if (import.meta.env.MODE === 'pages') return 'demo'
   try {
     const response = await fetch('/api/status')
     if (!response.ok) return 'demo'

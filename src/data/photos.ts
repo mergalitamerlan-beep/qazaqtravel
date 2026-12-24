@@ -17,7 +17,7 @@ const byId = new Map(photos.map((p) => [p.id, p]))
 
 export const getPhoto = (id: string) => byId.get(id)
 export const photoUrl = (id: string, size: 'full' | 'small' = 'full') =>
-  `/images/${id}${size === 'small' ? '-sm' : ''}.webp`
+  `${import.meta.env.BASE_URL}images/${id}${size === 'small' ? '-sm' : ''}.webp`
 
 /** Бағыт бетіндегі суреттер: <slug>, <slug>-2, … */
 export const photosOf = (slug: string) => photos.filter((p) => p.id === slug || new RegExp(`^${slug}-\\d+$`).test(p.id))

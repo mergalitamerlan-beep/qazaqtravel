@@ -24,7 +24,7 @@ export function MusicPlayer() {
   const VolumeIcon = volume === 0 ? VolumeX : volume < 0.5 ? Volume1 : Volume2
   return (
     <div className="fixed bottom-4 left-4 z-30 text-white sm:bottom-6 sm:left-6">
-      <audio ref={audio} src="/audio/dala.mp3" loop preload="none" onPlay={() => setPlaying(true)} onPause={() => setPlaying(false)} onError={() => setFailed(true)} />
+      <audio ref={audio} src={`${import.meta.env.BASE_URL}audio/dala.mp3`} loop preload="none" onPlay={() => setPlaying(true)} onPause={() => setPlaying(false)} onError={() => setFailed(true)} />
       <AnimatePresence mode="wait" initial={false}>
         {open ? (
           <motion.div

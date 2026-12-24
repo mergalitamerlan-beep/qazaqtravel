@@ -22,6 +22,12 @@ npm run build
 npm start          # http://localhost:8787
 ```
 
+## Интернеттегі нұсқасы
+
+<https://mergalitamerlan-beep.github.io/qazaqtravel/> (GitHub Pages, AI гид демо режимде).
+
+`npm run build:pages` командасы `dist-pages` папкасын жинайды, оның мазмұны `gh-pages` тармағында тұрады.
+
 ## Өз мәліметіңізді енгізу
 
 `src/config/site.ts` файлындағы `names` және `specialty` мәндерін өзгертіңіз. Олар барлық беттің footer-інде шығады.

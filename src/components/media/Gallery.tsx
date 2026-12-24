@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react'
 import { ChevronLeft, ChevronRight, Sparkles } from 'lucide-react'
 import { Modal } from '@/components/ui/Modal'
 import { Photo } from '@/components/ui/Photo'
-import type { PhotoInfo } from '@/data/photos'
+import { photoUrl, type PhotoInfo } from '@/data/photos'
 
 export function Gallery({ items }: { items: PhotoInfo[] }) {
   const [index, setIndex] = useState<number | null>(null)
@@ -43,7 +43,7 @@ export function Gallery({ items }: { items: PhotoInfo[] }) {
       {current && (
         <Modal wide label={current.title} onClose={() => setIndex(null)}>
           <div className="relative bg-ink">
-            <img src={`/images/${current.id}.webp`} alt={current.title} className="mx-auto max-h-[72dvh] w-full object-contain" />
+            <img src={photoUrl(current.id)} alt={current.title} className="mx-auto max-h-[72dvh] w-full object-contain" />
             <button type="button" onClick={() => move(-1)} aria-label="Алдыңғы сурет" className={`${arrow} left-4`}><ChevronLeft className="size-6" /></button>
             <button type="button" onClick={() => move(1)} aria-label="Келесі сурет" className={`${arrow} right-4`}><ChevronRight className="size-6" /></button>
           </div>

@@ -12,6 +12,7 @@
     "dev:api": "tsx watch server/index.ts",
     "typecheck": "tsc -p tsconfig.json --noEmit",
     "build": "tsc -p tsconfig.json --noEmit && vite build",
+    "build:pages": "tsc -p tsconfig.json --noEmit && vite build --mode pages --base /qazaqtravel/ --outDir dist-pages && node scripts/pages.mjs",
     "start": "tsx server/index.ts"
   },
   "dependencies": {
