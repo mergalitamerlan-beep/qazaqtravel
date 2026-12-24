@@ -4,7 +4,7 @@
  */
 export const author = {
   names: ['Мерғали Тамерлан', 'Маукенова Жанна'],
-  specialty: '[Мамандығыңыз]',
+  specialty: 'Digital Engineering, Digital Management and Design',
   subject: 'АКТ',
   university: 'Нархоз университеті',
   faculty: 'Цифрлық технологиялар мектебі',
