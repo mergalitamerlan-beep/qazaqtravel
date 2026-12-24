@@ -4,7 +4,7 @@ import { destinations } from '@/data/destinations'
 import { Logo } from './Logo'
 
 const credits = [
-  ['Автор', author.name],
+  [author.names.length > 1 ? 'Авторлар' : 'Автор', author.names.join(', ')],
   ['Пән', author.subject],
   ['Оқу орны', author.university],
   ['Факультет', author.faculty],
