@@ -1,0 +1,95 @@
+@import '@fontsource-variable/manrope/index.css';
+@import '@fontsource-variable/dm-sans/index.css';
+@import 'leaflet/dist/leaflet.css';
+@import 'tailwindcss';
+
+@theme {
+  --color-forest: #174d3b;
+  --color-cream: #f5f4ee;
+  --color-lime: #c9e66b;
+  --color-ink: #10251f;
+  --color-moss: #4f665d; /* екінші реттік мәтін, cream үстінде 5.9:1 */
+  --color-sand: #e6e4d8;
+
+  /* DM Sans-та кириллица жоқ. Қазақша мәтін — Manrope, ағылшынша тақырып пен сандар — DM Sans. */
+  --font-sans: 'Manrope Variable', system-ui, sans-serif;
+  --font-display: 'DM Sans Variable', 'Manrope Variable', system-ui, sans-serif;
+
+  --radius-card: 1.75rem;
+  --shadow-soft: 0 1px 2px rgb(16 37 31 / 0.04), 0 12px 32px -12px rgb(16 37 31 / 0.16);
+  --shadow-lift: 0 2px 4px rgb(16 37 31 / 0.05), 0 28px 56px -20px rgb(16 37 31 / 0.3);
+  --ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 6rem;
+  }
+  body {
+    @apply bg-cream font-sans text-ink antialiased;
+  }
+  h1, h2, h3 {
+    @apply font-bold tracking-tight text-balance;
+  }
+  p {
+    @apply text-pretty;
+  }
+  button, summary, select {
+    cursor: pointer;
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-lime);
+    outline-offset: 2px;
+    box-shadow: 0 0 0 2px var(--color-ink);
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, ::before, ::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+  }
+}
+
+@utility shell {
+  width: 100%;
+  max-width: 80rem;
+  margin-inline: auto;
+  padding-inline: 1.25rem;
+  @media (width >= 48rem) { padding-inline: 2.5rem; }
+}
+
+@utility field {
+  height: 3rem;
+  border-radius: 9999px;
+  border: 1px solid rgb(16 37 31 / 0.18);
+  background: white;
+  padding-inline: 1.15rem;
+  font-size: 0.95rem;
+}
+
+/* Дыбыс пен тәулік уақытының сырғытпасы */
+.range {
+  appearance: none;
+  height: 0.3rem;
+  border-radius: 9999px;
+  background: rgb(255 255 255 / 0.35);
+}
+.range::-webkit-slider-thumb {
+  appearance: none;
+  width: 1.15rem;
+  height: 1.15rem;
+  border-radius: 9999px;
+  background: var(--color-lime);
+}
+.range::-moz-range-thumb {
+  width: 1.15rem;
+  height: 1.15rem;
+  border: 0;
+  border-radius: 9999px;
+  background: var(--color-lime);
+}
+
+.leaflet-container { font-family: var(--font-sans); background: #dfe6dc; }
+.leaflet-popup-content-wrapper { border-radius: 1.25rem; box-shadow: var(--shadow-lift); }
+.leaflet-popup-content { margin: 0.9rem; width: 15rem !important; }
+.leaflet-popup-content p { margin: 0; }
+.leaflet-container a.leaflet-popup-close-button { top: 0.4rem; right: 0.4rem; }
