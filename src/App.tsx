@@ -11,6 +11,7 @@ const DestinationPage = lazy(() => import('@/pages/DestinationPage'))
 const AboutPage = lazy(() => import('@/pages/AboutPage'))
 const SmartTravelPage = lazy(() => import('@/pages/SmartTravelPage'))
 const GuidePage = lazy(() => import('@/pages/GuidePage'))
+const VideoPage = lazy(() => import('@/pages/VideoPage'))
 const NotFoundPage = lazy(() => import('@/pages/NotFoundPage'))
 
 export function App() {
@@ -25,6 +26,7 @@ export function App() {
             <Route path="about" element={<AboutPage />} />
             <Route path="smart-travel" element={<SmartTravelPage />} />
             <Route path="guide" element={<GuidePage />} />
+            <Route path="video" element={<VideoPage />} />
             <Route path="*" element={<NotFoundPage />} />
           </Route>
         </Routes>

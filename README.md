@@ -67,6 +67,7 @@ ant auth login   # or set ANTHROPIC_API_KEY, ant CLI: https://platform.claude.co
 | `/about` | Мақсаты, статистика, графиктер, маусым күнтізбесі |
 | `/smart-travel` | AI Travel Agent, карта, ауа райы, кесте, анимация |
 | `/guide` | QazaqTravel AI Assistant |
+| `/video` | Жанна мен Тамерланның диалогы: видео және басылатын мәтіні |
 
 ## Құрылымы
 
@@ -81,6 +82,7 @@ src/
   pages/             беттер
 public/images        суреттер (WebP, екі өлшемде)
 public/audio         фондық музыка
+public/video         диалог видеосы (1080p және телефонға 720p)
 scripts/             музыканы синтездейтін скрипт
 ```
 

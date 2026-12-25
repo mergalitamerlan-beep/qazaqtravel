@@ -16,4 +16,5 @@ export const navigation = [
   { to: '/about', label: 'Жоба туралы' },
   { to: '/smart-travel', label: 'Smart Travel' },
   { to: '/guide', label: 'AI Guide' },
+  { to: '/video', label: 'Видео' },
 ]

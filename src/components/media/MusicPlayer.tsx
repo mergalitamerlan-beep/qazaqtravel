@@ -14,6 +14,15 @@ export function MusicPlayer() {
     if (audio.current) audio.current.volume = volume
   }, [volume])
 
+  // Музыка мен видео қатар ойнамайды: бірі қосылса, екіншісі тоқтайды.
+  useEffect(() => {
+    const pauseOthers = (e: Event) => {
+      document.querySelectorAll<HTMLMediaElement>('audio, video').forEach((el) => { if (el !== e.target) el.pause() })
+    }
+    document.addEventListener('play', pauseOthers, true)
+    return () => document.removeEventListener('play', pauseOthers, true)
+  }, [])
+
   const toggle = () => {
     const el = audio.current
     if (!el) return
